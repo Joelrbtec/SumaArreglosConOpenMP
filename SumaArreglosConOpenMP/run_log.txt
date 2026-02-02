@@ -1,0 +1,8 @@
+[2026-02-01 21:17:21] [INFO] Inicio del programa. Log file: run_log.txt
+[2026-02-01 21:18:29] [INFO] Configuración elegida: N=1000000, threads=4, dataMode=1, scheduleChoice=1, chunk=0
+[2026-02-01 21:18:29] [INFO] Llenando arreglos con valores aleatorios (0..99)...
+[2026-02-01 21:18:29] [INFO] Ejecutando suma SECUENCIAL...
+[2026-02-01 21:18:29] [INFO] Tiempo secuencial = 6677 us
+[2026-02-01 21:18:29] [WARN] Tu compilación NO tiene OpenMP habilitado (_OPENMP no definido). Se ejecutará secuencial.
+[2026-02-01 21:18:29] [INFO] Validación = OK
+[2026-02-01 21:18:29] [INFO] Speedup=0.933454 | Eficiencia=93.345449%
